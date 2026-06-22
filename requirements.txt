@@ -1,0 +1,7 @@
+langchain
+langgraph
+dotenv
+elevenlabs
+langchain_groq
+requests
+langchain_tavily
